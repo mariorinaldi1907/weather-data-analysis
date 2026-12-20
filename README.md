@@ -64,4 +64,4 @@ Country names are the CSV column headers, for example `GB_temperature`, `DE_temp
 
 ## Background
 
-Built for the Object-Oriented Programming module of my BSc Computer Science (University of London).
+Built for the Object-Oriented Programming module of my BSc Computer Science.
